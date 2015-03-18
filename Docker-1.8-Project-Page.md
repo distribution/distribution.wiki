@@ -14,5 +14,9 @@
 ### Release Goals
 
 ***
+* v2 natively
+* peer-to-peer (aka docker-to-docker communication)
+* namespaces
+
 
 ***
