@@ -15,5 +15,8 @@
 ### Release Goals
 
 ***
-
+* separation of engine code 
+* new manifest format
+* engine blob store 
+* mirroring 
 ***
