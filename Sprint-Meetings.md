@@ -1,4 +1,4 @@
-Major decisions affecting the [Distribution Roadmap](https://github.com/docker/distribution/blob/master/open-design/ROADMAP.md) are discussed during these fortnightly meetings.
+Major decisions affecting the [Distribution Roadmap](https://github.com/docker/distribution/blob/master/ROADMAP.md) are discussed during these fortnightly meetings.
 
 The expected outcome of a Sprint Meeting is to review (or define) the next [Milestone](https://github.com/docker/distribution/milestones) and organize work for the 2-week Sprint.
 
@@ -15,7 +15,7 @@ Maintainers of other Docker subsystems (i.e., Engine, Swarm, …) are welcome to
 
 ### How does the content of a Milestone get defined?
 
-1. Maintainers review the [Distribution Roadmap](https://github.com/docker/distribution/blob/master/open-design/ROADMAP.md) and decide which items to target for the milestone. These are recorded as "Release Goals" on the Project Page.
+1. Maintainers review the [Distribution Roadmap](https://github.com/docker/distribution/blob/master/ROADMAP.md) and decide which items to target for the milestone. These are recorded as "Release Goals" on the Project Page.
 2. Maintainers triage the Community backlog to identify issues that correspond to the Release Goals. Placeholder issues are created so that all Release Goals are represented in the GitHub Milestone.
 3. Milestones get reviewed during Sprint Meetings, where Contributors and other Maintainers have the opportunity to provide their feedback. 
 
