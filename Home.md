@@ -1,6 +1,6 @@
 ## Distribution Project Planning
 
-The **Distribution Project** uses an [Open-Source Planning Process](https://github.com/docker/distribution/wiki/Open-Source-Planning-Process) to define the [Distribution Roadmap](https://github.com/docker/distribution/blob/master/open-design/ROADMAP.md) and the content of each [Milestone](https://github.com/docker/distribution/milestones).
+The **Distribution Project** uses an [Open-Source Planning Process](https://github.com/docker/distribution/wiki/Open-Source-Planning-Process) to define the [Distribution Roadmap](https://github.com/docker/distribution/blob/master/ROADMAP.md) and the content of each [Milestone](https://github.com/docker/distribution/milestones).
 
 Project Pages define the goals of each Milestone and identify current progress.
 
