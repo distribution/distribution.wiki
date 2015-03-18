@@ -1,6 +1,5 @@
 #### Resources
 * [Distribution Roadmap](https://github.com/docker/distribution/blob/master/ROADMAP.md)
-* [Progress Reports](https://github.com/docker/distribution/wiki/Progress-Reports)
 * [Project Pages](https://github.com/docker/distribution/wiki)
   * [Docker/1.6 Release](https://github.com/docker/distribution/wiki/docker-1.6-Project-Page)
   * [Docker/1.7 Release](https://github.com/docker/distribution/wiki/docker-1.7-Project-Page)
