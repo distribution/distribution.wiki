@@ -16,6 +16,3 @@ The [Roadmap](https://github.com/docker/distribution/blob/master/ROADMAP.md) get
 
 ### Sprint Meetings
 Major decisions affecting the [Roadmap](https://github.com/docker/distribution/blob/master/ROADMAP.md) are discussed during fortnightly [Sprint Meetings](https://github.com/docker/distribution/wiki/Sprint-Meetings).
-
-### Progress Reports
-Published by Maintainers, [Progress Reports](https://github.com/docker/distribution/wiki/Progress-Reports) provide summaries of recent progress. This report is also shared on the mailing list [docker-dev](https://groups.google.com/forum/#!forum/docker-dev). 
