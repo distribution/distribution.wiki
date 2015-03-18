@@ -1,0 +1,19 @@
+### Schedule
+
+***
+| Date | Item |
+|--------|----|
+| 05/12/2015 - draft | Code Freeze; first Release Candidate |
+| 06/02/2015 - draft | Release |
+
+
+### Tracking
+
+***
+* [Docker/1.7 Waffle Board](https://waffle.io/docker/distribution?label=Docker%2F1.7)
+
+### Release Goals
+
+***
+
+***
