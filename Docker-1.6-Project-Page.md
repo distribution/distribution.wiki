@@ -9,6 +9,7 @@
 ### Tracking
 
 ***
+* [Docker/1.6 Label](https://github.com/docker/distribution/issues?q=label%3ADocker%2F1.6+)
 * [Docker/1.6 Waffle Board](https://waffle.io/docker/distribution?label=Docker%2F1.6)
 
 ### Release Goals
