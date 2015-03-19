@@ -19,5 +19,6 @@
 * new manifest format
 * engine blob store 
 * mirroring 
+* TLS usage review/rehaul in the engine (enforce TLS 1.2, fix garant code)
 
 ***
