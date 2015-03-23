@@ -22,8 +22,8 @@
 + [x] support for image manifest digests [#46](https://github.com/docker/distribution/issues/46)
 
 __Dependencies:__
-- docker-engine communicates with the hub using v2 [#253](https://github.com/docker/distribution/issues/253)
-- the hub is upgraded to registry 2.0 [#203](https://github.com/docker/distribution/issues/203)
++ [x] docker-engine communicates with the hub using v2 [#253](https://github.com/docker/distribution/issues/253)
++ [x] the hub is upgraded to registry 2.0 [#203](https://github.com/docker/distribution/issues/203)
 
 #### Sprint Goals
 
