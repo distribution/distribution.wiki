@@ -17,8 +17,8 @@
 ***
 
 - registry 2.0 is officially released and is replacing python-registry officially 
-- tarsum is removed in favor of sha256 [#252](https://github.com/docker/distribution/issues/252)
-- support for image manifest digests [#46](https://github.com/docker/distribution/issues/46)
+- tarsum is removed in favor of sha256 [#252](https://github.com/docker/distribution/issues/252) -- merged.
+- support for image manifest digests [#46](https://github.com/docker/distribution/issues/46) -- merged.
 
 __Dependencies:__
 - docker-engine communicates with the hub using v2 [#253](https://github.com/docker/distribution/issues/253)
