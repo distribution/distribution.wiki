@@ -33,6 +33,7 @@ _Mar 23 - Apr 6_
 [Docker/Sprint Waffle Board](https://waffle.io/docker/distribution?label=sprint)
 
 * quality quality quality: fix bugs, fix bugs, enhance output, test and performance
+* documentation
 * be available for unexpected bug reports, meta requests for help, birthday triage
 
 ***
