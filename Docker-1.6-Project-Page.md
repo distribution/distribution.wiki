@@ -28,7 +28,7 @@ __Dependencies:__
 #### Sprint Goals
 
 ***
-**Sprint 13** -- _Mar 23 - Apr 6_ 
+**Sprint 13** (_Mar 23 - Apr 6_)
 
 [Docker/Sprint Waffle Board](https://waffle.io/docker/distribution?label=sprint)
 
