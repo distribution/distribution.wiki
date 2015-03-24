@@ -17,7 +17,7 @@
 
 ***
 
-- [] registry 2.0 is officially released and is replacing python-registry officially [#186](https://github.com/docker/distribution/issues/186)
++ [ ] registry 2.0 is officially released and is replacing python-registry officially [#186](https://github.com/docker/distribution/issues/186)
 + [x] tarsum is removed in favor of sha256 [#252](https://github.com/docker/distribution/issues/252)
 + [x] support for image manifest digests [#46](https://github.com/docker/distribution/issues/46)
 
