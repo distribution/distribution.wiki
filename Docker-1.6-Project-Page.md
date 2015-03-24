@@ -29,9 +29,8 @@ __Dependencies:__
 
 ***
 [Docker/Sprint Waffle Board](https://waffle.io/docker/distribution?label=sprint)
+
 **Sprint 13** (_Mar 23 - Apr 6_)
-
-
 
 * quality quality quality: fix bugs, fix bugs, enhance output, test and performance
   * [ enhancements ](https://github.com/docker/distribution/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Asprint+label%3Aenhancement)
