@@ -32,9 +32,9 @@ __Dependencies:__
 
 **Sprint 13** (_Mar 23 - Apr 6_)
 
-* Quality: fix bugs, fix bugs, enhance output, test and performance #296
+* Quality: fix bugs, enhance output, test, and performance [#296](https://github.com/docker/distribution/issues/296)
   
-* Documentation: #301
+* Documentation: [#301](https://github.com/docker/distribution/issues/301)
 * be available for unexpected bug reports, meta requests for help, birthday triage
 
 ***
