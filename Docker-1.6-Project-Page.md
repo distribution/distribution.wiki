@@ -32,11 +32,9 @@ __Dependencies:__
 
 **Sprint 13** (_Mar 23 - Apr 6_)
 
-* quality quality quality: fix bugs, fix bugs, enhance output, test and performance
-  * [ enhancements ](https://github.com/docker/distribution/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Asprint+label%3Aenhancement)
-  * [ refactor ](https://github.com/docker/distribution/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Asprint+label%3Arefactor)
-  * [ bugs ](https://github.com/docker/distribution/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Asprint+label%3Abug)
-* [Release Documentation](https://github.com/docker/distribution/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Asprint+label%3Adocumentation)
+* Quality: fix bugs, fix bugs, enhance output, test and performance #296
+  
+* Documentation: #301
 * be available for unexpected bug reports, meta requests for help, birthday triage
 
 ***
