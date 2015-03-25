@@ -35,6 +35,7 @@ __Dependencies:__
 * Quality: [#296](https://github.com/docker/distribution/issues/296)
   * fix bugs, enhance output, test, and performance 
 * Documentation: [#301](https://github.com/docker/distribution/issues/301)
-* be available for unexpected bug reports, meta requests for help, birthday triage
+* Availability:
+  * be available for unexpected bug reports, meta requests for help, birthday triage
 
 ***
