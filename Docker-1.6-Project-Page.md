@@ -9,15 +9,12 @@
 ### Tracking
 
 ***
-* [Docker/1.6 Label](https://github.com/docker/distribution/issues?q=label%3ADocker%2F1.6+)
-* [Docker/1.6 Waffle Board](https://waffle.io/docker/distribution?label=docker%2F1.6)
-* [Docker/Sprint Waffle Board](https://waffle.io/docker/distribution?label=sprint)
 
 | GH Filter | Waffle Board |
 |--------|----|
 | [Docker/1.6](https://github.com/docker/distribution/issues?q=label%3ADocker%2F1.6+) | [Docker/1.6](https://waffle.io/docker/distribution?label=docker%2F1.6) |
-|  | [Sprint](https://waffle.io/docker/distribution?label=sprint) |
-|  | [In Progress](https://waffle.io/docker/distribution?label=in%20progress) |
+|  | [Sprint View](https://waffle.io/docker/distribution?label=sprint) |
+|  | [In Progress View](https://waffle.io/docker/distribution?label=in%20progress) |
 
 ### Release Goals
 
