@@ -10,11 +10,10 @@
 
 ***
 
-| GH Filter | Waffle Board |
+| GitHub | Waffle Board |
 |--------|----|
 | [Docker/1.6](https://github.com/docker/distribution/issues?q=label%3ADocker%2F1.6+) | [Docker/1.6](https://waffle.io/docker/distribution?label=docker%2F1.6) |
-|  | [Sprint View](https://waffle.io/docker/distribution?label=sprint) |
-|  | [In Progress View](https://waffle.io/docker/distribution?label=in%20progress) |
+
 
 ### Release Goals
 
