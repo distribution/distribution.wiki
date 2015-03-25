@@ -6,15 +6,6 @@
 | 03/22/2015 | Code Freeze; first Release Candidate |
 | 04/07/2015 | Release |
 
-### Tracking
-
-***
-
-| GitHub | Waffle Board |
-|--------|----|
-| [Docker/1.6](https://github.com/docker/distribution/issues?q=label%3ADocker%2F1.6+) | [Docker/1.6](https://waffle.io/docker/distribution?label=docker%2F1.6) |
-
-
 ### Release Goals
 
 ***
@@ -26,6 +17,14 @@
 __Dependencies:__
 + [x] docker-engine communicates with the hub using v2 [#253](https://github.com/docker/distribution/issues/253)
 + [x] the hub is upgraded to registry 2.0 [#203](https://github.com/docker/distribution/issues/203)
+
+#### Tracking
+
+***
+
+| GitHub | Waffle Board |
+|--------|----|
+| [Docker/1.6](https://github.com/docker/distribution/issues?q=label%3ADocker%2F1.6+) | [Docker/1.6](https://waffle.io/docker/distribution?label=docker%2F1.6) |
 
 #### Sprint Goals
 
