@@ -30,7 +30,7 @@ __Dependencies:__
 
 ***
 
-**Sprint 13** (_Mar 23 - Apr 6_)
+**Sprint 12** (_Mar 23 - Apr 6_)
 
 * Quality: [#296](https://github.com/docker/distribution/issues/296)
   * fix bugs, enhance output, test, and performance 
