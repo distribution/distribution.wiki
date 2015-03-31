@@ -4,6 +4,7 @@
   * [Docker/1.8 Release](https://github.com/docker/distribution/wiki/Docker-1.8-Project-Page)
   * [Docker/1.7 Release](https://github.com/docker/distribution/wiki/docker-1.7-Project-Page)
   * [Docker/1.6 Release](https://github.com/docker/distribution/wiki/docker-1.6-Project-Page)
+
 #### Process
 * [Open Source Planning Process](https://github.com/docker/distribution/wiki/Open-Source-Planning-Process)
 * [Sprint Meetings](https://github.com/docker/distribution/wiki/Sprint-Meetings)
