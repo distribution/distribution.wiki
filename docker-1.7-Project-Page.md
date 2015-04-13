@@ -25,4 +25,8 @@
 
 ### Sprint 14
 
-* Distribution interface refactoring plan #354
+***
+
+* [Distribution interface refactoring plan](https://github.com/docker/distribution/issues/354)
+* Work on mirroring is starting
+* 
