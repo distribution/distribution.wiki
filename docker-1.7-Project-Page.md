@@ -22,3 +22,7 @@
 * TLS usage review/rehaul in the engine (enforce TLS 1.2, fix garant code)
 
 ***
+
+### Sprint 14
+
+* Distribution interface refactoring plan #354
