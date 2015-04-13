@@ -23,10 +23,12 @@
 
 ***
 
-### Sprint 14
+### Sprint 14 (13 Apr - )
 
 ***
 
 * [Distribution interface refactoring plan](https://github.com/docker/distribution/issues/354)
 * Work on mirroring is starting
-* 
+* Separation of Engine Code: Registry Client Design and Implementation Plan for the Engine
+
+
