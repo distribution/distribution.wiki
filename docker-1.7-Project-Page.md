@@ -3,8 +3,8 @@
 ***
 | Date | Item |
 |--------|----|
-| 05/12/2015 - draft | Code Freeze; first Release Candidate |
-| 06/02/2015 - draft | Release |
+| 05/26/2015 | Code Freeze; first Release Candidate |
+| 06/16/2015 | Release |
 
 
 ### Tracking
