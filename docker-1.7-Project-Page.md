@@ -21,11 +21,11 @@
 * mirroring 
 * TLS usage review/rehaul in the engine (enforce TLS 1.2, fix garant code)
 
-***
-
-### Sprint 14 (13 Apr - )
+### Sprint Goals
 
 ***
+#### Sprint 14 
+_(13 Apr 2015 - 24 Apr 2015)_
 
 * [Distribution interface refactoring plan](https://github.com/docker/distribution/issues/354)
 * Mirroring
