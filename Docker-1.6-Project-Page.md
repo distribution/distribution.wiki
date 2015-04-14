@@ -4,7 +4,7 @@
 | Date | Item |
 |--------|----|
 | 03/22/2015 | Code Freeze; first Release Candidate |
-| 04/07/2015 | Release |
+| 04/16/2015 | Release |
 
 ### Release Goals
 
