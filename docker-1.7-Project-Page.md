@@ -24,14 +24,16 @@ _(13 Apr 2015 - 24 Apr 2015)_
 
 * [Distribution interface refactoring plan](https://github.com/docker/distribution/issues/354)
 * Mirroring
-* Separation of Engine Code: _Registry Client Design and Implementation Plan for the Engine_
+* Separation of Engine Code:
+  * _Registry Client Design and Implementation Plan for the Engine_
 * Documentation: landing page
 
 #### Sprint 15 
 _(27 Apr 2015 - 8 May 2015)_
 
 1. **Separation of Engine Code**
-  * devise interfaces
+  * Devise interfaces
+  * Agree on the concepts of #193
 
 ### Tracking
 
