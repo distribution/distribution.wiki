@@ -11,7 +11,7 @@
 
 ***
 * **P1** [separation of engine code](https://github.com/docker/distribution/issues/185)
-* **P1** mirroring 
+* **P1** mirroring #19
 * **P2** engine blob store 
 * **P2** new manifest format
 * TLS usage review/rehaul in the engine (enforce TLS 1.2, fix token fetch code) 
@@ -34,7 +34,8 @@ _(27 Apr 2015 - 8 May 2015)_
 1. **Separation of Engine Code**
   * Devise interfaces
   * Agree on the concepts of #193
-
+2. **Mirroring**
+  * 
 ### Tracking
 
 ***
