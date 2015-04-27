@@ -33,5 +33,6 @@ _(27 Apr 2015 - 8 May 2015)_
 ### Tracking
 
 ***
+* [Docker/1.7 Milestone](https://github.com/docker/distribution/labels/docker%2F1.7)
 * [Docker/1.7 Waffle Board](https://waffle.io/docker/distribution?label=Docker%2F1.7)
 
