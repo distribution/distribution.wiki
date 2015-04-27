@@ -30,8 +30,8 @@ _(13 Apr 2015 - 24 Apr 2015)_
 #### Sprint 15 
 _(27 Apr 2015 - 8 May 2015)_
 
-**1. Separation of Engine Code**
-  * devise interfaces
+1. **Separation of Engine Code**
+* devise interfaces
 
 ### Tracking
 
