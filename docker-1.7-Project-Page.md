@@ -10,11 +10,11 @@
 ### Release Goals
 
 ***
-* [separation of engine code](https://github.com/docker/distribution/issues/185)
-* new manifest format
-* engine blob store 
-* mirroring 
-* TLS usage review/rehaul in the engine (enforce TLS 1.2, fix garant code)
+* **P1** [separation of engine code](https://github.com/docker/distribution/issues/185)
+* **P1** mirroring 
+* **P2** new manifest format
+* **P2** engine blob store 
+* TLS usage review/rehaul in the engine (enforce TLS 1.2, fix token fetch code) 
 
 ### Sprint Goals
 
@@ -35,4 +35,3 @@ _(27 Apr 2015 - 8 May 2015)_
 ***
 * [Docker/1.7 Milestone](https://github.com/docker/distribution/labels/docker%2F1.7)
 * [Docker/1.7 Waffle Board](https://waffle.io/docker/distribution?label=Docker%2F1.7)
-
