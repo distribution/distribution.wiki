@@ -35,7 +35,10 @@ _(27 Apr 2015 - 8 May 2015)_
   * Devise interfaces
   * Agree on the concepts of #193
 2. **Mirroring**
+  * Distribute a proposal to the team
   * 
+
+
 ### Tracking
 
 ***
