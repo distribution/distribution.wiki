@@ -12,8 +12,8 @@
 ***
 * **P1** [separation of engine code](https://github.com/docker/distribution/issues/185)
 * **P1** mirroring 
-* **P2** new manifest format
 * **P2** engine blob store 
+* **P2** new manifest format
 * TLS usage review/rehaul in the engine (enforce TLS 1.2, fix token fetch code) 
 
 ### Sprint Goals
