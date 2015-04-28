@@ -11,7 +11,7 @@
 
 ***
 
-#### separation of engine code #447
+#### Separation of engine code #447
 
 * [ ] **P1** Namespace Specification #303
 * [ ] **P1** Namespace package and tool #344
@@ -23,7 +23,7 @@
 * [ ] **P2** engine blob store 
 * [ ] **P2** new manifest format
 
-#### mirroring [#19](https://github.com/docker/distribution/issues/19)
+#### Mirroring [#19](https://github.com/docker/distribution/issues/19)
 * [ ] **P1** Registry v2 Mirror Proposal [#459](https://github.com/docker/distribution/issues/459)
 
 #### Security
