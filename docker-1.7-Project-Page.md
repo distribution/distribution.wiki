@@ -13,7 +13,7 @@
 
 #### separation of engine code
 
-* **P1** separation of engine code [#185](https://github.com/docker/distribution/issues/185)
+* **P1** separation of engine code [#185](https://github.com/docker/distribution/issues/447)
 * **P1** mirroring [#19](https://github.com/docker/distribution/issues/19)
 * **P2** engine blob store 
 * **P2** new manifest format
