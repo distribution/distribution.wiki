@@ -32,7 +32,7 @@ _(13 Apr 2015 - 24 Apr 2015)_
 _(27 Apr 2015 - 8 May 2015)_
 
 1. **Separation of Engine Code** #185
-  * Devise interfaces
+  * Devise interfaces #354
   * Agree on the concepts of #193
 2. **Mirroring**
   * Distribute a proposal to the team
