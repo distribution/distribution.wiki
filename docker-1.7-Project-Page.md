@@ -24,7 +24,8 @@
 * [ ] **P2** Engine implementation of blobstore using existing graph
 * [ ] **P2** New manifest format
 
-#### Mirroring [#19](https://github.com/docker/distribution/issues/19)
+#### Mirroring 
+* [ ] **P1** Support for pull-through cached mirroring [#19](https://github.com/docker/distribution/issues/19)
 * [ ] **P1** Registry v2 Mirror Proposal [#459](https://github.com/docker/distribution/issues/459)
 * [ ] **P1** Add mirror support to Engine [#84](https://github.com/docker/distribution/issues/84)
 
