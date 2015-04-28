@@ -1,11 +1,8 @@
 ### Schedule
 
 ***
-| Date | Item |
-|--------|----|
-| 05/26/2015 | Code Freeze; first Release Candidate |
-| 06/16/2015 | Release |
-
+* 05/26/2015 - Code Freeze
+* 06/16/2015 - Release
 
 ### Release Goals
 
