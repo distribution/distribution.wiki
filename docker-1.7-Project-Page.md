@@ -24,9 +24,9 @@
 * [ ] **P2** Engine implementation of blobstore using existing graph
 * [ ] **P2** New manifest format
 
-#### Mirroring [#19](https://github.com/docker/distribution/issues/19)
+#### Mirroring 
 The registry should be able to operate as a pull-through mirroring cache. This means that if a pull operation cannot proceed locally due to missing content, the registry should be able to defer the request to an upstream registry.
-* [ ] **P1** Support for pull-through cached mirroring 
+* [ ] **P1** Support for pull-through cached mirroring [#19](https://github.com/docker/distribution/issues/19)
 * [ ] **P1** Registry v2 Mirror Proposal [#459](https://github.com/docker/distribution/issues/459)
 * [ ] **P1** Add mirror support to Engine [#84](https://github.com/docker/distribution/issues/84)
 
