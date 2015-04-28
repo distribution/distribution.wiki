@@ -39,9 +39,11 @@ _(27 Apr 2015 - 8 May 2015)_
 
 1. **Separation of Engine Code** 
   * Devise interfaces
+  * Preliminary work on separation of v2 code
+  * Evaluate v1 code future
   * Agree on the concepts of [#193](https://github.com/docker/distribution/issues/193)
 2. **Mirroring** 
-  * Registry v2 Mirror Proposal [#459](https://github.com/docker/distribution/issues/459)
+  * Mirror Proposal [#459](https://github.com/docker/distribution/issues/459)
   
 
 
