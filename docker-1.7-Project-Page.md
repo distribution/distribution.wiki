@@ -20,8 +20,9 @@
 * [ ] **P1** Distribution client package (provides interface on top of registry client and namespace)
 * [ ] **P1** Docker engine code refactor to use distribution client; [ see WIP](https://github.com/dmcgowan/docker/tree/use-distribution-api)
 * [ ] **P1** Docker V1 fallback code integrated with distribution client
-* [ ] **P2** engine blob store 
-* [ ] **P2** new manifest format
+* [ ] **P2** Distribution push/pull to blobstore interface
+* [ ] **P2** Engine implementation of blobstore using existing graph
+* [ ] **P2** New manifest format
 
 #### Mirroring [#19](https://github.com/docker/distribution/issues/19)
 * [ ] **P1** Registry v2 Mirror Proposal [#459](https://github.com/docker/distribution/issues/459)
