@@ -15,7 +15,7 @@
 
 * [ ] **P1** Namespace Specification [#303](https://github.com/docker/distribution/issues/303)
 * [ ] **P1** Namespace package and tool [#344](https://github.com/docker/distribution/issues/344)
-* [ ] **P1** Distribution interface refactor [#193](https://github.com/docker/distribution/issues/193)
+* [ ] **P1** Distribution interface refactor [#193](https://github.com/docker/distribution/issues/193), [#354](https://github.com/docker/distribution/issues/354)
 * [ ] **P1** Registry client using distribution interface [#387](https://github.com/docker/distribution/issues/387)
 * [ ] **P1** Distribution client package (provides interface on top of registry client and namespace)
 * [ ] **P1** Docker engine code refactor to use distribution client; [ see WIP](https://github.com/dmcgowan/docker/tree/use-distribution-api)
