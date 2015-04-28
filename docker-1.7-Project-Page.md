@@ -10,7 +10,7 @@
 ### Release Goals
 
 ***
-* **P1** [separation of engine code](https://github.com/docker/distribution/issues/185)
+* **P1** [separation of engine code](https://github.com/docker/distribution/issues/185) #185
 * **P1** mirroring #19
 * **P2** engine blob store 
 * **P2** new manifest format
