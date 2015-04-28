@@ -11,14 +11,14 @@
 
 ***
 
-#### Separation of engine code #447
+#### Separation of engine code [#447](https://github.com/docker/distribution/issues/447)
 
-* [ ] **P1** Namespace Specification #303
-* [ ] **P1** Namespace package and tool #344
-* [ ] **P1** Distribution interface refactor #193
-* [ ] **P1** Registry client using distribution interface #387
+* [ ] **P1** Namespace Specification [#303](https://github.com/docker/distribution/issues/303)
+* [ ] **P1** Namespace package and tool [#344](https://github.com/docker/distribution/issues/344)
+* [ ] **P1** Distribution interface refactor [#193](https://github.com/docker/distribution/issues/193)
+* [ ] **P1** Registry client using distribution interface [#387](https://github.com/docker/distribution/issues/387)
 * [ ] **P1** Distribution client package (provides interface on top of registry client and namespace)
-* [ ] **P1** Docker engine code refactor to use distribution client (see https://github.com/dmcgowan/docker/tree/use-distribution-api for WIP)
+* [ ] **P1** [Docker engine code refactor to use distribution client -- WIP](https://github.com/dmcgowan/docker/tree/use-distribution-api)
 * [ ] **P1** Docker V1 fallback code integrated with distribution client
 * [ ] **P2** engine blob store 
 * [ ] **P2** new manifest format
