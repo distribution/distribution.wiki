@@ -29,7 +29,7 @@
 
 #### Security
 
-* [ ] **P3** TLS usage review/rehaul in the engine (enforce TLS 1.2, fix token fetch code) 
+* [ ] **P3** TLS usage review/rehaul in the engine (enforce TLS 1.2, fix token fetch code) [#279](https://github.com/docker/distribution/issues/279)
 
 ### Sprint Goals
 
