@@ -43,7 +43,7 @@ _(27 Apr 2015 - 8 May 2015)_
 1. **Separation of Engine Code** 
   * Devise interfaces
   * Agree on the concepts of [#193](https://github.com/docker/distribution/issues/193)
-2. **Mirroring** [#19](https://github.com/docker/distribution/issues/19)
+2. **Mirroring** 
   * Registry v2 Mirror Proposal [#459](https://github.com/docker/distribution/issues/459)
   
 
