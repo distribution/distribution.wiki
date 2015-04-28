@@ -12,7 +12,7 @@
 ***
 
 #### Separation of engine code [#447](https://github.com/docker/distribution/issues/447)
-
+To get the distribution related code split out of the engine, distribution will need a full client implementation which is capable of registry discovery and configuration through namespace as well as provide the necessary interface implementations for the engine.
 * [ ] **P1** Namespace Specification [#303](https://github.com/docker/distribution/issues/303)
 * [ ] **P1** Namespace package and tool [#344](https://github.com/docker/distribution/issues/344)
 * [ ] **P1** Distribution interface refactor [#193](https://github.com/docker/distribution/issues/193), [#354](https://github.com/docker/distribution/issues/354)
