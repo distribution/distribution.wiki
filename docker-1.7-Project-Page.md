@@ -36,7 +36,7 @@
 #### Sprint 15 
 _(27 Apr 2015 - 8 May 2015)_
 
-1. **Separation of Engine Code** [#185](https://github.com/docker/distribution/issues/185)
+1. **Separation of Engine Code** 
   * Devise interfaces [#354](https://github.com/docker/distribution/issues/354)
   * Agree on the concepts of [#193](https://github.com/docker/distribution/issues/193)
 2. **Mirroring** [#19](https://github.com/docker/distribution/issues/19)
