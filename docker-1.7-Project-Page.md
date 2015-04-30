@@ -27,7 +27,7 @@ The registry should be able to operate as a pull-through mirroring cache. This m
 * [ ] **P1** Registry v2 Mirror Proposal [#459](https://github.com/docker/distribution/issues/459)
 * [ ] **P1** Add mirror support to Engine [#84](https://github.com/docker/distribution/issues/84)
 
-#### Replace the existing docker registry implementation (AKA v1) as the primary implementation
+#### Registry 2.0
 * [ ] **P1** 
 * [ ] **P1** 
 
