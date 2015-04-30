@@ -29,7 +29,7 @@ The registry should be able to operate as a pull-through mirroring cache. This m
 
 #### Registry 2.0 API
 * [ ] **P1** Implement soft deletes of manifests and blobs through the Registry HTTP API  [#461](https://github.com/docker/distribution/issues/461)
-* [ ] **P1** 
+* [ ] **P1** Add repository catalog API to Registry HTTP JSON API
 
 #### Security
 
