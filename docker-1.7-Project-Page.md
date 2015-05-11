@@ -53,7 +53,7 @@ _(27 Apr 2015 - 8 May 2015)_
 #### Sprint 16 
 _(11 May 2015 - 22 May 2015)_
 
-1.
+1. 
 
 2. **Mirroring** 
   * Implementation
