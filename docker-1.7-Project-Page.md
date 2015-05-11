@@ -18,8 +18,8 @@ To get the distribution related code split out of the engine, distribution will 
 * [ ] **P2** Namespace package and tool [#344](https://github.com/docker/distribution/issues/344)
 * [ ] **P2** Distribution client package (provides interface on top of registry client and namespace)
 * [ ] **P2** Distribution push/pull to blobstore interface
-* [ ] **P2** Engine implementation of blobstore using existing graph
-* [ ] **P2** New manifest format
+* [ ] **P3** Engine implementation of blobstore using existing graph
+* [ ] **P3** New manifest format
 
 
 #### Mirroring 
