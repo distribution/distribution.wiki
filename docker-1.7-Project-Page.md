@@ -29,8 +29,8 @@ The registry should be able to operate as a pull-through mirroring cache. This m
 * [ ] **P1** Add mirror support to Engine [#84](https://github.com/docker/distribution/issues/84)
 
 #### Registry 2.0 API
-* [ ] **P1** Implement soft deletes of manifests and blobs through the Registry HTTP API  [#461](https://github.com/docker/distribution/issues/461)
-* [ ] **P1** Add repository catalog API to Registry HTTP JSON API [#441](https://github.com/docker/distribution/issues/441), [#382](https://github.com/docker/distribution/issues/382)
+* [ ] **P2** Implement soft deletes of manifests and blobs through the Registry HTTP API  [#461](https://github.com/docker/distribution/issues/461)
+* [ ] **P2** Add repository catalog API to Registry HTTP JSON API [#441](https://github.com/docker/distribution/issues/441), [#382](https://github.com/docker/distribution/issues/382)
 
 #### Security
 
