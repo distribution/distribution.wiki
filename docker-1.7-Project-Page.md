@@ -49,7 +49,14 @@ _(27 Apr 2015 - 8 May 2015)_
 2. **Mirroring** 
   * Mirror Proposal [#459](https://github.com/docker/distribution/issues/459)
   
+#### Sprint 16 
+_(11 May 2015 - 22 May 2015)_
 
+1.
+
+2. **Mirroring** 
+  * Implementation
+  * Client PR 
 
 ### Tracking
 
