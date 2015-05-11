@@ -12,11 +12,11 @@
 To get the distribution related code split out of the engine, distribution will need a full client implementation which is capable of registry discovery and configuration through namespace as well as provide the necessary interface implementations for the engine.
 * [ ] **P1** Distribution interface refactor [#193](https://github.com/docker/distribution/issues/193), [#354](https://github.com/docker/distribution/issues/354)
 * [ ] **P1** Registry client using distribution interface [#387](https://github.com/docker/distribution/issues/387)
+* [ ] **P1** Docker engine code refactor to use distribution client; [ see WIP](https://github.com/dmcgowan/docker/tree/use-distribution-api)
+* [ ] **P1** Docker V1 fallback code integrated with distribution client
 * [ ] **P2** Namespace Specification [#303](https://github.com/docker/distribution/issues/303)
 * [ ] **P2** Namespace package and tool [#344](https://github.com/docker/distribution/issues/344)
 * [ ] **P2** Distribution client package (provides interface on top of registry client and namespace)
-* [ ] **P1** Docker engine code refactor to use distribution client; [ see WIP](https://github.com/dmcgowan/docker/tree/use-distribution-api)
-* [ ] **P1** Docker V1 fallback code integrated with distribution client
 * [ ] **P2** Distribution push/pull to blobstore interface
 * [ ] **P2** Engine implementation of blobstore using existing graph
 * [ ] **P2** New manifest format
