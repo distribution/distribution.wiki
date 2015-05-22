@@ -13,6 +13,16 @@
 
 ### Release Goals
 
+
+* [ ] WIP **P2** Namespace package and tool [#344](https://github.com/docker/distribution/issues/344)
+* [ ] WIP **P2** Distribution push/pull to blobstore interface
+* [ ] WIP **P1** Distribution interface refactor [#193](https://github.com/docker/distribution/issues/193), [#354](https://github.com/docker/distribution/issues/354)
+
+* [ ] **P3** Engine implementation of blobstore using existing graph
+* [ ] **P3** New manifest format
+* [ ] **P3** Docker V1 fallback code integrated with distribution client
+
+
 ***
 * v2 natively
 * peer-to-peer (aka docker-to-docker communication)
