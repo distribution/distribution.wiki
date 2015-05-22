@@ -11,19 +11,11 @@
 #### Separation of engine code [#447](https://github.com/docker/distribution/issues/447)
 To get the distribution related code split out of the engine, distribution will need a full client implementation which is capable of registry discovery and configuration through namespace as well as provide the necessary interface implementations for the engine.
 
-* [ ] WIP **P1** Distribution interface refactor [#193](https://github.com/docker/distribution/issues/193), [#354](https://github.com/docker/distribution/issues/354)
 * [X] **P1** Registry client using distribution interface [#387](https://github.com/docker/distribution/issues/387)
 * [ ] F **P1** Docker engine code refactor to use distribution client; [ see WIP](https://github.com/dmcgowan/docker/tree/use-distribution-api)
 
 * [X] **P2** Namespace Specification [#303](https://github.com/docker/distribution/issues/303)
-* [ ] WIP **P2** Namespace package and tool [#344](https://github.com/docker/distribution/issues/344)
 * [X] **P2** Distribution client package (provides interface on top of registry client and namespace)
-* [ ] WIP **P2** Distribution push/pull to blobstore interface
-
-
-* [ ] **P3** Engine implementation of blobstore using existing graph
-* [ ] **P3** New manifest format
-* [ ] **P3** Docker V1 fallback code integrated with distribution client
 
 
 #### Mirroring 
@@ -35,11 +27,6 @@ The registry should be able to operate as a pull-through mirroring cache. This m
 #### Registry 2.0 API
 
 * [ ] WIP **P2** Implement soft deletes of manifests and blobs through the Registry HTTP API  [#461](https://github.com/docker/distribution/issues/461)
-* [ ] **P2** Add repository catalog API to Registry HTTP JSON API [#441](https://github.com/docker/distribution/issues/441), [#382](https://github.com/docker/distribution/issues/382)
-
-#### Security
-
-* [ ] **P3** TLS usage review/rehaul in the engine (enforce TLS 1.2, fix token fetch code) [#279](https://github.com/docker/distribution/issues/279)
 
 ### Sprint Goals
 
