@@ -23,6 +23,15 @@
 * [ ] **P3** Docker V1 fallback code integrated with distribution client
 
 
+#### Registry 2.0 API
+
+* [ ] **P2** Add repository catalog API to Registry HTTP JSON API [#441](https://github.com/docker/distribution/issues/441), [#382](https://github.com/docker/distribution/issues/382)
+
+#### Security
+
+* [ ] **P3** TLS usage review/rehaul in the engine (enforce TLS 1.2, fix token fetch code) [#279](https://github.com/docker/distribution/issues/279)
+
+
 ***
 * v2 natively
 * peer-to-peer (aka docker-to-docker communication)
