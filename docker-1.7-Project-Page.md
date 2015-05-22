@@ -10,26 +10,31 @@
 
 #### Separation of engine code [#447](https://github.com/docker/distribution/issues/447)
 To get the distribution related code split out of the engine, distribution will need a full client implementation which is capable of registry discovery and configuration through namespace as well as provide the necessary interface implementations for the engine.
-* [ ] **P1** Distribution interface refactor [#193](https://github.com/docker/distribution/issues/193), [#354](https://github.com/docker/distribution/issues/354)
-* [ ] **P1** Registry client using distribution interface [#387](https://github.com/docker/distribution/issues/387)
-* [ ] **P1** Docker engine code refactor to use distribution client; [ see WIP](https://github.com/dmcgowan/docker/tree/use-distribution-api)
-* [ ] **P1** Docker V1 fallback code integrated with distribution client
-* [ ] **P2** Namespace Specification [#303](https://github.com/docker/distribution/issues/303)
-* [ ] **P2** Namespace package and tool [#344](https://github.com/docker/distribution/issues/344)
-* [ ] **P2** Distribution client package (provides interface on top of registry client and namespace)
-* [ ] **P2** Distribution push/pull to blobstore interface
+
+* [ ] WIP **P1** Distribution interface refactor [#193](https://github.com/docker/distribution/issues/193), [#354](https://github.com/docker/distribution/issues/354)
+* [X] **P1** Registry client using distribution interface [#387](https://github.com/docker/distribution/issues/387)
+* [ ] F **P1** Docker engine code refactor to use distribution client; [ see WIP](https://github.com/dmcgowan/docker/tree/use-distribution-api)
+
+* [X] **P2** Namespace Specification [#303](https://github.com/docker/distribution/issues/303)
+* [ ] WIP **P2** Namespace package and tool [#344](https://github.com/docker/distribution/issues/344)
+* [X] **P2** Distribution client package (provides interface on top of registry client and namespace)
+* [ ] WIP **P2** Distribution push/pull to blobstore interface
+
+
 * [ ] **P3** Engine implementation of blobstore using existing graph
 * [ ] **P3** New manifest format
+* [ ] **P3** Docker V1 fallback code integrated with distribution client
 
 
 #### Mirroring 
 The registry should be able to operate as a pull-through mirroring cache. This means that if a pull operation cannot proceed locally due to missing content, the registry should be able to defer the request to an upstream registry.
+* [X] **P1** Add mirror support to Engine [#84](https://github.com/docker/distribution/issues/84)
+* [X] **P1** Registry v2 Mirror Proposal [#459](https://github.com/docker/distribution/issues/459)
 * [ ] **P1** Support for pull-through cached mirroring [#19](https://github.com/docker/distribution/issues/19)
-* [ ] **P1** Registry v2 Mirror Proposal [#459](https://github.com/docker/distribution/issues/459)
-* [ ] **P1** Add mirror support to Engine [#84](https://github.com/docker/distribution/issues/84)
 
 #### Registry 2.0 API
-* [ ] **P2** Implement soft deletes of manifests and blobs through the Registry HTTP API  [#461](https://github.com/docker/distribution/issues/461)
+
+* [ ] WIP **P2** Implement soft deletes of manifests and blobs through the Registry HTTP API  [#461](https://github.com/docker/distribution/issues/461)
 * [ ] **P2** Add repository catalog API to Registry HTTP JSON API [#441](https://github.com/docker/distribution/issues/441), [#382](https://github.com/docker/distribution/issues/382)
 
 #### Security
