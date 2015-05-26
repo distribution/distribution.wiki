@@ -50,6 +50,8 @@ _(11 May 2015 - 22 May 2015)_
 #### Sprint 17 
 _(26 May 2015 - 5 Jun 2015)_
 
+1. High-level Objectives [#567](https://github.com/docker/distribution/issues/567)
+
 ### Tracking
 
 ***
