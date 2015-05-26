@@ -47,6 +47,9 @@ _(11 May 2015 - 22 May 2015)_
 
 * Goal: Merge all the P1s for this Release. This is the last Sprint before Code Freeze.
 
+#### Sprint 17 
+_(26 May 2015 - 5 Jun 2015)_
+
 ### Tracking
 
 ***
