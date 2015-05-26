@@ -31,8 +31,9 @@ The registry should be able to operate as a pull-through mirroring cache. This m
 ### Sprint Goals
 
 ***
-#### Sprint 15 
-_(27 Apr 2015 - 8 May 2015)_
+
+#### Sprint 17 
+_(26 May 2015 - 5 Jun 2015)_
 
 1. **Separation of Engine Code** 
   * Devise interfaces
@@ -41,16 +42,6 @@ _(27 Apr 2015 - 8 May 2015)_
   * Agree on the concepts of [#193](https://github.com/docker/distribution/issues/193)
 2. **Mirroring** 
   * Mirror Proposal [#459](https://github.com/docker/distribution/issues/459)
-  
-#### Sprint 16 
-_(11 May 2015 - 22 May 2015)_
-
-* Goal: Merge all the P1s for this Release. This is the last Sprint before Code Freeze.
-
-#### Sprint 17 
-_(26 May 2015 - 5 Jun 2015)_
-
-* High-level Objectives [#567](https://github.com/docker/distribution/issues/567)
 
 ### Tracking
 
