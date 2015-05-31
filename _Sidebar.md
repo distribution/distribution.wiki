@@ -8,3 +8,7 @@
 #### Process
 * [Open Source Planning Process](https://github.com/docker/distribution/wiki/Open-Source-Planning-Process)
 * [Sprint Meetings](https://github.com/docker/distribution/wiki/Sprint-Meetings)
+
+#### Project
+
+* [Wardening](https://github.com/docker/distribution/wiki/Project-wardening)
