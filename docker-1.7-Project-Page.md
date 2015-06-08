@@ -43,6 +43,9 @@ _(26 May 2015 - 5 Jun 2015)_
 2. **Mirroring** 
   * Mirror Proposal [#459](https://github.com/docker/distribution/issues/459)
 
+#### Sprint 18 
+_(8 Jun 2015 - 19 Jun 2015)_
+
 ### Tracking
 
 ***
