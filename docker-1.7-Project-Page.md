@@ -46,6 +46,15 @@ _(26 May 2015 - 5 Jun 2015)_
 #### Sprint 18 
 _(8 Jun 2015 - 19 Jun 2015)_
 
+1. **Mirroring implementation**
+  * https://github.com/docker/distribution/pull/610
+
+2. **Separation of engine code continued**
+ * v1 deprecation plan
+ * engine refactor discussion with engine team
+ * container format brainstorming
+ * manifest evolutions
+
 ### Tracking
 
 ***
