@@ -58,4 +58,4 @@ _(8 Jun 2015 - 19 Jun 2015)_
 ### Tracking
 
 ***
-* [Docker/1.7 Milestone](https://github.com/docker/distribution/labels/docker%2F1.7)
+* [Distribution/1.7 Milestone](https://github.com/docker/distribution/labels/docker%2F1.7)
