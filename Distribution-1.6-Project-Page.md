@@ -24,7 +24,7 @@ __Dependencies:__
 
 | GitHub | Waffle Board |
 |--------|----|
-| [Docker/1.6](https://github.com/docker/distribution/issues?q=label%3ADocker%2F1.6+) | [Docker/1.6](https://waffle.io/docker/distribution?label=docker%2F1.6) |
+| [Distribution/1.6](https://github.com/docker/distribution/issues?q=label%3ADocker%2F1.6+) | [Distribution/1.6](https://waffle.io/docker/distribution?label=docker%2F1.6) |
 
 ### Sprint Goals
 
