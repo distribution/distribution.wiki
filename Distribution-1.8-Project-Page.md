@@ -9,7 +9,7 @@
 ### Tracking
 
 ***
-* [Docker/1.8 Waffle Board](https://waffle.io/docker/distribution?label=Docker%2F1.8)
+* [Distribution/1.8 Waffle Board](https://waffle.io/docker/distribution?label=Docker%2F1.8)
 
 ### Release Goals
 
