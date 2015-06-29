@@ -5,13 +5,9 @@
 * 07/21/2015 - Code Freeze
 * 08/04/2015 - Release
 
-
-### Tracking
+### Release Goals
 
 ***
-* [Distribution/1.8 Waffle Board](https://waffle.io/docker/distribution?label=Docker%2F1.8)
-
-### Release Goals
 
 #### Separation of engine code [#447](https://github.com/docker/distribution/issues/447)
 To get the distribution related code split out of the engine, distribution will need a full client implementation which is capable of registry discovery and configuration through namespace as well as provide the necessary interface implementations for the engine.
@@ -51,4 +47,7 @@ The registry should be able to operate as a pull-through mirroring cache. This m
 * namespaces
 
 
+### Tracking
+
 ***
+* [Distribution/1.8 Waffle Board](https://waffle.io/docker/distribution?label=Docker%2F1.8)
