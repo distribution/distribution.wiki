@@ -26,6 +26,10 @@ The registry should be able to operate as a pull-through mirroring cache. This m
 * [ ] **P1** Implement soft deletes of manifests and blobs through the Registry HTTP API  [#461](https://github.com/docker/distribution/issues/461)
 * [ ] **P2** Add repository catalog API to Registry HTTP JSON API [#441](https://github.com/docker/distribution/issues/441), [#382](https://github.com/docker/distribution/issues/382)
 
+#### Security
+
+* [ ] **P3** TLS usage review/rehaul in the engine (enforce TLS 1.2, fix token fetch code) [#279](https://github.com/docker/distribution/issues/279)
+
 * [ ] WIP **P2** Namespace package and tool [#344](https://github.com/docker/distribution/issues/344)
 * [ ] WIP **P2** Distribution push/pull to blobstore interface
 * [ ] WIP **P1** Distribution interface refactor [#193](https://github.com/docker/distribution/issues/193), [#354](https://github.com/docker/distribution/issues/354)
@@ -35,9 +39,6 @@ The registry should be able to operate as a pull-through mirroring cache. This m
 * [ ] **P3** Docker V1 fallback code integrated with distribution client
 
 
-#### Security
-
-* [ ] **P3** TLS usage review/rehaul in the engine (enforce TLS 1.2, fix token fetch code) [#279](https://github.com/docker/distribution/issues/279)
 
 
 ***
