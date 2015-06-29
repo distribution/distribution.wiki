@@ -2,8 +2,8 @@
 
 ***
 * 07/16/2015 - Registry v2.1 Release
-* 07/21/2015 - Code Freeze
-* 08/04/2015 - Release
+* 07/21/2015 - Core 1.8 Code Freeze
+* 08/04/2015 - Registry v2.2 Release, Core 1.8 Release
 
 ### Release Goals
 
