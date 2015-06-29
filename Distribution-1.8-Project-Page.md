@@ -13,6 +13,10 @@
 
 ### Release Goals
 
+#### Separation of engine code [#447](https://github.com/docker/distribution/issues/447)
+To get the distribution related code split out of the engine, distribution will need a full client implementation which is capable of registry discovery and configuration through namespace as well as provide the necessary interface implementations for the engine.
+
+* [ ] **P1** Docker engine code refactor to use distribution client; [ see WIP](https://github.com/dmcgowan/docker/tree/use-distribution-api)
 
 * [ ] WIP **P2** Namespace package and tool [#344](https://github.com/docker/distribution/issues/344)
 * [ ] WIP **P2** Distribution push/pull to blobstore interface
