@@ -1,9 +1,9 @@
 ### Schedule
 
 ***
-| Date | Item |
-|--------|----|
-| 08/04/2015 - draft | Release |
+* 07/16/2015 - Registry v2.1 Release
+* 07/21/2015 - Code Freeze
+* 08/04/2015 - Release
 
 
 ### Tracking
