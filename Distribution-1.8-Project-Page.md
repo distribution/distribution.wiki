@@ -18,6 +18,12 @@ To get the distribution related code split out of the engine, distribution will 
 
 * [ ] **P1** Docker engine code refactor to use distribution client; [ see WIP](https://github.com/dmcgowan/docker/tree/use-distribution-api)
 
+#### Mirroring 
+The registry should be able to operate as a pull-through mirroring cache. This means that if a pull operation cannot proceed locally due to missing content, the registry should be able to defer the request to an upstream registry.
+
+* [ ] **P1** Support for pull-through cached mirroring [#19](https://github.com/docker/distribution/issues/19)
+
+
 * [ ] WIP **P2** Namespace package and tool [#344](https://github.com/docker/distribution/issues/344)
 * [ ] WIP **P2** Distribution push/pull to blobstore interface
 * [ ] WIP **P1** Distribution interface refactor [#193](https://github.com/docker/distribution/issues/193), [#354](https://github.com/docker/distribution/issues/354)
