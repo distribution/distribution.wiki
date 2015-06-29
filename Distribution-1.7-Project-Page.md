@@ -12,17 +12,14 @@
 To get the distribution related code split out of the engine, distribution will need a full client implementation which is capable of registry discovery and configuration through namespace as well as provide the necessary interface implementations for the engine.
 
 * [X] **P1** Registry client using distribution interface [#387](https://github.com/docker/distribution/issues/387)
-* [ ] F **P1** Docker engine code refactor to use distribution client; [ see WIP](https://github.com/dmcgowan/docker/tree/use-distribution-api)
-
+(https://github.com/dmcgowan/docker/tree/use-distribution-api)
 * [X] **P2** Namespace Specification [#303](https://github.com/docker/distribution/issues/303)
 * [X] **P2** Distribution client package (provides interface on top of registry client and namespace)
-
 
 #### Mirroring 
 The registry should be able to operate as a pull-through mirroring cache. This means that if a pull operation cannot proceed locally due to missing content, the registry should be able to defer the request to an upstream registry.
 * [X] **P1** Add mirror support to Engine [#84](https://github.com/docker/distribution/issues/84)
 * [X] **P1** Registry v2 Mirror Proposal [#459](https://github.com/docker/distribution/issues/459)
-* [ ] **P1** Support for pull-through cached mirroring [#19](https://github.com/docker/distribution/issues/19)
 
 #### Registry 2.0 API
 
