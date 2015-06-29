@@ -1,9 +1,11 @@
 ### Schedule
 
 ***
-* 07/16/2015 - Registry v2.1 Release
-* 07/21/2015 - Core 1.8 Code Freeze
-* 08/04/2015 - Registry v2.2 Release, Core 1.8 Release
+| Date | Registry  | Core Platform |
+|------|-----------|---------------|
+| 07/16/2015 | v2.1 Release |  |
+| 07/21/2015 |  | 1.8 Code Freeze |
+| 08/04/2015 | v2.2 Release | 1.8 Release |
 
 ### Release Goals
 
