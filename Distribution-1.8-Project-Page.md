@@ -29,18 +29,6 @@ To get the distribution related code split out of the engine, distribution will 
 
 #### Security
 
-* [ ] **P3** TLS usage review/rehaul in the engine (enforce TLS 1.2, fix token fetch code) [#279](https://github.com/docker/distribution/issues/279)
-
-
-
-
-
-
-***
-* v2 natively
-* peer-to-peer (aka docker-to-docker communication)
-* namespaces
-
 
 ### Tracking
 
