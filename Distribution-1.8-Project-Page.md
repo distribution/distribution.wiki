@@ -14,6 +14,7 @@
 
 #### Separation of engine code [#447](https://github.com/docker/distribution/issues/447)
 To get the distribution related code split out of the engine, distribution will need a full client implementation which is capable of registry discovery and configuration through namespace as well as provide the necessary interface implementations for the engine. 
+
 _Relates to ROADMAP.md goal: "Replace the existing push and pull code in the docker engine with the distribution package"_
 * [ ] WIP **P1** Distribution interface refactor [#193](https://github.com/docker/distribution/issues/193), [#354](https://github.com/docker/distribution/issues/354)
 
