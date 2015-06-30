@@ -13,14 +13,13 @@
 
 
 #### Separation of engine code [#447](https://github.com/docker/distribution/issues/447)
-_Relates to: "Replace the existing push and pull code in the docker engine with the distribution package"_
-
 To get the distribution related code split out of the engine, distribution will need a full client implementation which is capable of registry discovery and configuration through namespace as well as provide the necessary interface implementations for the engine. 
+_Relates to ROADMAP.md goal: "Replace the existing push and pull code in the docker engine with the distribution package"_
 * [ ] WIP **P1** Distribution interface refactor [#193](https://github.com/docker/distribution/issues/193), [#354](https://github.com/docker/distribution/issues/354)
 
 
 #### Notable Registry v2.1 Features
-_Relates to "Unlock new distribution models"_ 
+_Relates to ROADMAP.md goal: "Unlock new distribution models"_ 
 
 * [ ] **P1** Support for pull-through cached mirroring [#19](https://github.com/docker/distribution/issues/19)
 * [ ] **P1** Implement soft deletes of manifests and blobs through the Registry HTTP API  [#461](https://github.com/docker/distribution/issues/461)
