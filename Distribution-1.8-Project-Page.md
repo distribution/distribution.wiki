@@ -22,13 +22,8 @@ To get the distribution related code split out of the engine, distribution will 
 * [ ] **P3** New manifest format
 * [ ] **P3** Docker V1 fallback code integrated with distribution client
 
-#### Mirroring 
-The registry should be able to operate as a pull-through mirroring cache. This means that if a pull operation cannot proceed locally due to missing content, the registry should be able to defer the request to an upstream registry.
-
+#### Notable Registry v2.1 Features
 * [ ] **P1** Support for pull-through cached mirroring [#19](https://github.com/docker/distribution/issues/19)
-
-#### Registry 2.0 API
-
 * [ ] **P1** Implement soft deletes of manifests and blobs through the Registry HTTP API  [#461](https://github.com/docker/distribution/issues/461)
 * [ ] **P1** Add repository catalog API to Registry HTTP JSON API [#441](https://github.com/docker/distribution/issues/441), [#382](https://github.com/docker/distribution/issues/382), [#653](https://github.com/docker/distribution/issues/653)
 
