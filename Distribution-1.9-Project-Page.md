@@ -1,8 +1,8 @@
 ### Schedule
 
 ***
-* 09/22/2015 - Code Freeze
-* 10/06/2015 - Release
+* 09/22/2015 - Core Platform 1.9 Code Freeze
+* 10/06/2015 - Core Platform 1.9 Release
 
 ### Release Goals
 
