@@ -1,6 +1,8 @@
 ### Schedule
 
 ***
+* 09/22/2015 - Code Freeze
+* 10/06/2015 - Release
 
 ### Release Goals
 
