@@ -27,7 +27,9 @@ _Relates to ROADMAP.md goal: "Unlock new distribution models"_
 * [ ] **P1** Implement soft deletes of manifests and blobs through the Registry HTTP API  [#461](https://github.com/docker/distribution/issues/461)
 * [ ] **P1** Add repository catalog API to Registry HTTP JSON API [#441](https://github.com/docker/distribution/issues/441), [#382](https://github.com/docker/distribution/issues/382), [#653](https://github.com/docker/distribution/issues/653)
 
-#### Security
+#### Sprint 20 
+_(13 Jul 2015 - 24 Jul 2015)_
+
 
 
 ### Tracking
