@@ -3,9 +3,8 @@
 ***
 | Date | Registry  | Core Platform |
 |------|-----------|---------------|
-| 07/16/2015 | [v2.1 Release](https://github.com/docker/distribution/issues?utf8=%E2%9C%93&q=+milestone%3ARegistry%2F2.1+label%3Afeature+) |  |
 | 07/21/2015 |  | 1.8 Code Freeze |
-| 08/04/2015 | [v2.2 Release](https://github.com/docker/distribution/issues?utf8=%E2%9C%93&q=milestone%3ARegistry%2F2.2+label%3Afeature+) | 1.8 Release |
+| 08/04/2015 |[v2.1 Release](https://github.com/docker/distribution/issues?utf8=%E2%9C%93&q=+milestone%3ARegistry%2F2.1+label%3Afeature+) | 1.8 Release |
 
 ### Release Goals
 
