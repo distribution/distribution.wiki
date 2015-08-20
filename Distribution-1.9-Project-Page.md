@@ -2,7 +2,7 @@
 
 ***
 * 09/22/2015 - Core Platform 1.9 Code Freeze
-* 10/06/2015 - Core Platform 1.9 Release
+* 10/13/2015 - Core Platform 1.9 Release
 
 ### Release Goals
 
