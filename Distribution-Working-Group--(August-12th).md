@@ -1,4 +1,3 @@
-# 8/12
 
 ## New Members
 Rob Dolin, Microsoft
