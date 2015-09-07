@@ -11,8 +11,8 @@
 ### Sprint Goals
 
 ***
-#### Sprint 22 
-_(10 Aug 2015 - 21 Aug 2015)_
+#### Sprint 24
+_(8 Sept 2015 - 18 Sept 2015)_
 
 ### Tracking
 
