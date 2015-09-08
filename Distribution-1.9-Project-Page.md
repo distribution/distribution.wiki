@@ -1,9 +1,6 @@
 ### Schedule
 
 ***
-* 09/22/2015 - Core Platform 1.9 Code Freeze
-* 10/13/2015 - Core Platform 1.9 Release
-
 | Date | Registry  | Core Platform |
 |------|-----------|---------------|
 | 09/22/2015 |  | 1.9 Code Freeze |
