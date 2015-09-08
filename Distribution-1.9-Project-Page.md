@@ -7,7 +7,7 @@
 | Date | Registry  | Core Platform |
 |------|-----------|---------------|
 | 09/22/2015 |  | 1.9 Code Freeze |
-| 10/13/2015 |[v2.2 Release](https://github.com/docker/distribution/milestones/Registry/2.2) | 1.9 Release |
+| 10/13/2015 |[v2.2 Release](https://github.com/docker/distribution/issues?q=is%3Aopen+milestone%3ARegistry%2F2.2+label%3Afeature) | 1.9 Release |
 ### Release Goals
 
 ***
