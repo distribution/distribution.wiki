@@ -6,7 +6,7 @@ Project Pages define the goals of each Milestone and identify current progress.
 
 | Project Page | Target Date  | Current Sprint |  Platform Version |
 |--------------|-------------|----------------|----------------|
-|[Distribution/1.9](https://github.com/docker/distribution/wiki/distribution-1.9-Project-Page)| 10/13/2015 | [Sprint 24 ](https://github.com/docker/distribution/wiki/Distribution-1.9-Project-Page#sprint-24)|  Docker 1.9.0 |
+|[Distribution/1.9](https://github.com/docker/distribution/wiki/distribution-1.9-Project-Page)| 10/28/2015 | [Sprint 25 ](https://github.com/docker/distribution/wiki/Distribution-1.9-Project-Page#sprint-25)|  Docker 1.9.0 |
 |[Distribution/1.8](https://github.com/docker/distribution/wiki/distribution-1.8-Project-Page)| 08/04/2015 |  |  Docker 1.8.0 |
 | [Distribution/1.7](https://github.com/docker/distribution/wiki/distribution-1.7-Project-Page)|   06/18/2015 |  |  Docker 1.7.0 |
 |  [Distribution/1.6](https://github.com/docker/distribution/wiki/Distribution-1.6-Project-Page) |  04/16/2015 |  |  Docker 1.6.0 |
