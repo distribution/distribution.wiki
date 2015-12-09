@@ -1,6 +1,6 @@
 0. Compile release notes detailing features and gotchas since the last release.
 
-1. Update the MAINTAINERS (if necessary) and AUTHORS file
+1. Update the MAINTAINERS (if necessary) and AUTHORS and .mailmap files.
 
 2. Create a signed tag.  Distribution uses semantic versioning.  Tags are of the format `vx.y.z[-rcn]`
 You will need PGP installed and a PGP key.  The key should be registered at keybase.io.  The comment for the tag should include the release notes
