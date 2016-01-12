@@ -9,10 +9,14 @@
 
 ***
 
-### Sprint Goals
+### Release Goals
 
-***
+P1:
 
-### Tracking
+ * Support for multi-arch manifests
+ * Support for cross repository pushes
 
-***
+P2:
+
+ * experimental HDFS driver
+ * GCS enhancements and fixes
