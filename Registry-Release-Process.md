@@ -26,4 +26,4 @@ e.g. to release `2.3.1`
 
 90. Build a new distribution/registry image on [Docker hub](https://hub.docker.com/u/distribution/dashboard) by adding a new automated build with the new tag and re-building the images.
 
-100. :cake: :fire_engine:
+100. :cake: :ambulance: 
