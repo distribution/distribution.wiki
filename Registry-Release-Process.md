@@ -1,4 +1,4 @@
-10. Compile release notes detailing features and gotchas since the last release.
+10. Compile release notes detailing features and since the last release.  Update the CHANGELOG.md file.
 
 20. Update the version file: https://github.com/docker/distribution/blob/master/version/version.go
 
